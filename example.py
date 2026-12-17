@@ -27,7 +27,7 @@ def fetch(token, types, terms, countries, max_rows, verified_only):
         "withEmailOnly": True,
         "verifiedOnly": verified_only,
     })
-    return list(client.dataset(run["defaultDatasetId"]).iterate_items())
+    return list(client.dataset(run.default_dataset_id).iterate_items())
 
 
 def tons(row):

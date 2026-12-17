@@ -24,7 +24,7 @@ run = client.actor("rel8ble/recycleinme-scraper").call(run_input={
     "withEmailOnly": True,
 })
 
-for o in client.dataset(run["defaultDatasetId"]).iterate_items():
+for o in client.dataset(run.default_dataset_id).iterate_items():
     print(o["recordType"], o["subcategory"], o["quantity"], o["offerCountry"], o["companyName"], o["email"])
 ```
 
